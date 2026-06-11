@@ -2,8 +2,10 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import CertBadge from '../components/CertBadge.jsx'
-import { COUNTRIES } from '../data/countries.js'
-import { CERTIFICATION_TYPES, PRICE_RANGES } from '../data/restaurants.js'
+import { COUNTRIES, COUNTRY_BY_CODE } from '../data/countries.js'
+import { CERTIFICATION_TYPES } from '../data/restaurants.js'
+import { isConfigured } from '../utils/communityApi.js'
+import { geocode } from '../utils/nominatim.js'
 import {
   addSubmission,
   listSubmissions,
@@ -60,8 +62,24 @@ export default function SubmitPage() {
     setErrors(errs)
     if (Object.keys(errs).length > 0) return
 
+    // Geocode now, while the submitter is present — approved entries need
+    // coordinates to appear on the map. Failure is fine; a moderator can
+    // fill the coordinates in later.
+    let coords = {}
+    try {
+      const countryName = COUNTRY_BY_CODE[form.country]?.name || ''
+      const matches = await geocode(
+        `${form.address}, ${form.city}, ${countryName}`,
+        { limit: 1 },
+      )
+      if (matches[0]) coords = { lat: matches[0].lat, lng: matches[0].lng }
+    } catch {
+      /* offline or Nominatim hiccup — submission still goes through */
+    }
+
     await addSubmission({
       ...form,
+      ...coords,
       cuisine: form.cuisine
         .split(',')
         .map((s) => s.trim())
@@ -109,7 +127,7 @@ export default function SubmitPage() {
       {submitted && (
         <div className="card success-banner" role="status">
           <h2>{t('submit.successTitle')}</h2>
-          <p>{t('submit.successBody')}</p>
+          <p>{isConfigured() ? t('submit.successBodyLive') : t('submit.successBody')}</p>
         </div>
       )}
 
@@ -207,7 +225,9 @@ export default function SubmitPage() {
         <button type="submit" className="btn btn-primary btn-lg">
           {t('submit.submitBtn')}
         </button>
-        <p className="form-hint">{t('submit.storageNote')}</p>
+        <p className="form-hint">
+          {isConfigured() ? t('submit.storageNoteLive') : t('submit.storageNote')}
+        </p>
       </form>
 
       {submissions.length > 0 && (

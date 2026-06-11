@@ -249,8 +249,10 @@
     "authorityRequired": "Bitte nenne die Zertifizierungsstelle für einen zertifizierten Eintrag.",
     "submitBtn": "Restaurant einreichen",
     "storageNote": "Einreichungen werden derzeit nur auf deinem Gerät gespeichert. Sobald ein Prüf-Backend angeschlossen ist, werden sie vor der Veröffentlichung kontrolliert.",
+    "storageNoteLive": "Deine Einreichung landet in unserer Prüf-Warteschlange. Jeder Eintrag wird vor der Veröffentlichung kontrolliert — Halal-Angaben erscheinen nie ungeprüft.",
     "successTitle": "Vielen Dank!",
     "successBody": "Deine Einreichung wurde auf diesem Gerät gespeichert. Sobald das Prüf-Backend live ist, wird sie verifiziert und veröffentlicht.",
+    "successBodyLive": "Deine Einreichung wurde zur Prüfung übermittelt. Sobald sie freigegeben ist, erscheint das Restaurant für alle in der App.",
     "yourSubmissions": "Deine Einreichungen auf diesem Gerät",
     "pending": "Wird geprüft",
     "remove": "Entfernen"

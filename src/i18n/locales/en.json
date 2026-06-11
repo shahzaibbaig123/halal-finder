@@ -215,8 +215,10 @@
     "authorityRequired": "Please name the certifying authority for a certified listing.",
     "submitBtn": "Submit restaurant",
     "storageNote": "Submissions are currently saved on your device only. Once a review backend is connected, they'll be checked before appearing publicly.",
+    "storageNoteLive": "Your submission goes to our review queue. A moderator checks every entry before it appears publicly — halal claims are never published unreviewed.",
     "successTitle": "Thank you!",
     "successBody": "Your submission has been saved on this device. When the review backend goes live it will be verified and published.",
+    "successBodyLive": "Your submission has been sent for review. Once a moderator approves it, the restaurant will appear in the app for everyone.",
     "yourSubmissions": "Your submissions on this device",
     "pending": "Pending review",
     "remove": "Remove"

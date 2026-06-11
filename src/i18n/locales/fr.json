@@ -249,8 +249,10 @@
     "authorityRequired": "Veuillez indiquer l'organisme certificateur pour une fiche certifiée.",
     "submitBtn": "Envoyer le restaurant",
     "storageNote": "Les propositions sont pour l'instant enregistrées uniquement sur votre appareil. Une fois le backend de modération connecté, elles seront vérifiées avant publication.",
+    "storageNoteLive": "Votre proposition rejoint notre file de modération. Chaque entrée est vérifiée avant publication — aucune mention halal n'est publiée sans contrôle.",
     "successTitle": "Merci !",
     "successBody": "Votre proposition a été enregistrée sur cet appareil. Dès que le backend de modération sera actif, elle sera vérifiée puis publiée.",
+    "successBodyLive": "Votre proposition a été envoyée pour vérification. Dès qu'un modérateur l'approuve, le restaurant apparaît dans l'appli pour tout le monde.",
     "yourSubmissions": "Vos propositions sur cet appareil",
     "pending": "En attente de vérification",
     "remove": "Supprimer"

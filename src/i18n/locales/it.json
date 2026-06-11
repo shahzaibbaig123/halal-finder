@@ -249,8 +249,10 @@
     "authorityRequired": "Indica l'ente certificatore per una scheda certificata.",
     "submitBtn": "Invia ristorante",
     "storageNote": "Le segnalazioni per ora vengono salvate solo sul tuo dispositivo. Quando il backend di revisione sarà collegato, verranno controllate prima della pubblicazione.",
+    "storageNoteLive": "La tua segnalazione entra nella nostra coda di revisione. Ogni voce viene controllata prima della pubblicazione — le dichiarazioni halal non vengono mai pubblicate senza verifica.",
     "successTitle": "Grazie!",
     "successBody": "La tua segnalazione è stata salvata su questo dispositivo. Quando il backend di revisione sarà attivo, verrà verificata e pubblicata.",
+    "successBodyLive": "La tua segnalazione è stata inviata per la revisione. Appena un moderatore la approva, il ristorante apparirà nell'app per tutti.",
     "yourSubmissions": "Le tue segnalazioni su questo dispositivo",
     "pending": "In attesa di revisione",
     "remove": "Rimuovi"

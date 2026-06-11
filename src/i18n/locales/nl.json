@@ -249,8 +249,10 @@
     "authorityRequired": "Noem de certificerende instantie voor een gecertificeerde vermelding.",
     "submitBtn": "Restaurant indienen",
     "storageNote": "Aanmeldingen worden voorlopig alleen op je apparaat opgeslagen. Zodra een beoordelings-backend is aangesloten, worden ze gecontroleerd vóór publicatie.",
+    "storageNoteLive": "Je aanmelding gaat naar onze beoordelingswachtrij. Een moderator controleert elke invoer vóór publicatie — halal-claims verschijnen nooit ongecontroleerd.",
     "successTitle": "Bedankt!",
     "successBody": "Je aanmelding is op dit apparaat opgeslagen. Zodra het beoordelings-backend live is, wordt die geverifieerd en gepubliceerd.",
+    "successBodyLive": "Je aanmelding is ter beoordeling verzonden. Zodra een moderator die goedkeurt, verschijnt het restaurant voor iedereen in de app.",
     "yourSubmissions": "Jouw aanmeldingen op dit apparaat",
     "pending": "In behandeling",
     "remove": "Verwijderen"

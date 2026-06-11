@@ -103,6 +103,8 @@ export async function addSubmission(data) {
       address: data.address,
       city: data.city,
       country: data.country,
+      lat: data.lat ?? null,
+      lng: data.lng ?? null,
       cuisine: data.cuisine || [],
       certification_type: data.certificationType || null,
       certification_authority: data.certificationAuthority || null,
@@ -112,4 +114,43 @@ export async function addSubmission(data) {
       notes: data.notes || null,
     }),
   })
+}
+
+/** Map an approved submission row to the app's restaurant shape. */
+function submissionToRestaurant(row) {
+  if (row.lat == null || row.lng == null) return null // not mappable yet
+  return {
+    id: `sub-${row.id}`,
+    name: row.name,
+    address: row.address,
+    city: row.city,
+    country: row.country,
+    lat: row.lat,
+    lng: row.lng,
+    cuisine: row.cuisine || [],
+    certification: {
+      type: row.certification_type || 'self-certified',
+      authority: row.certification_authority || null,
+      source: row.certification_source
+        ? `Community submission — ${row.certification_source}`
+        : 'Community submission (moderated)',
+      verified: (row.created_at || '').slice(0, 10) || null,
+    },
+    price: null,
+    rating: null,
+    hours: null,
+    hoursRaw: null,
+    phone: row.phone || null,
+    website: row.website || null,
+    description: row.notes || null,
+  }
+}
+
+/**
+ * Approved community submissions, as restaurants. RLS only ever exposes
+ * rows a moderator has approved in the dashboard.
+ */
+export async function fetchApprovedSubmissions() {
+  const rows = await rest('submissions?status=eq.approved&select=*')
+  return rows.map(submissionToRestaurant).filter(Boolean)
 }

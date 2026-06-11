@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 
 import { RESTAURANTS } from '../data/restaurants.js'
+import {
+  fetchApprovedSubmissions,
+  isConfigured,
+} from '../utils/communityApi.js'
 import { parseOpeningHours } from '../utils/hours.js'
 import { fetchHalalRestaurants } from '../utils/overpass.js'
 import { useVenueStats } from './useCommunity.js'
@@ -45,6 +49,16 @@ function writeCache(data) {
 // One in-flight request shared by every component using this hook (Home and
 // Results both mount it), so Overpass is hit at most once per session.
 let inflight = null
+
+// Moderator-approved community submissions, fetched once per session.
+let approvedInflight = null
+
+function loadApproved() {
+  if (!approvedInflight) {
+    approvedInflight = fetchApprovedSubmissions().catch(() => [])
+  }
+  return approvedInflight
+}
 
 function loadLive() {
   if (!inflight) {
@@ -121,6 +135,19 @@ export function useRestaurants() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  // Moderator-approved community submissions join the dataset as venues.
+  const [approved, setApproved] = useState([])
+  useEffect(() => {
+    if (!isConfigured()) return undefined
+    let cancelled = false
+    loadApproved().then((rows) => {
+      if (!cancelled) setApproved(rows)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
   // Blend in community aggregates. Venues keep their own `rating` when they
   // have one (seed data); live OSM venues have none, so the community average
   // also becomes their effective rating — which makes the rating filter/sort
@@ -128,8 +155,11 @@ export function useRestaurants() {
   // label the source honestly.
   const venueStats = useVenueStats()
   const restaurants = useMemo(() => {
-    if (Object.keys(venueStats).length === 0) return state.restaurants
-    return state.restaurants.map((r) => {
+    const combined = approved.length
+      ? [...state.restaurants, ...approved]
+      : state.restaurants
+    if (Object.keys(venueStats).length === 0) return combined
+    return combined.map((r) => {
       const stats = venueStats[r.id]
       if (!stats) return r
       return {
@@ -140,7 +170,7 @@ export function useRestaurants() {
         halalConfirmed: stats.halalConfirmed,
       }
     })
-  }, [state.restaurants, venueStats])
+  }, [state.restaurants, approved, venueStats])
 
   return { ...state, restaurants }
 }

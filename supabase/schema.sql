@@ -48,6 +48,8 @@ create table if not exists public.submissions (
   address     text not null,
   city        text not null,
   country     text not null check (country in ('DE', 'NL', 'BE', 'AT', 'CH')),
+  lat         double precision,
+  lng         double precision,
   cuisine     text[] default '{}',
   certification_type      text check (certification_type in ('certified', 'self-certified', 'halal-options')),
   certification_authority text,
@@ -60,10 +62,14 @@ create table if not exists public.submissions (
 
 alter table public.submissions enable row level security;
 
--- Write-only for the public: submissions are reviewed in the dashboard
--- before ever being published, so there is no anon select policy.
+-- The public can submit, and can read ONLY approved entries — pending and
+-- rejected rows stay invisible until a moderator approves them in the
+-- dashboard. Approved entries appear in the app as restaurants.
 create policy "anyone can submit" on public.submissions
   for insert with check (true);
+
+create policy "approved submissions are public" on public.submissions
+  for select using (status = 'approved');
 
 -- ─── Storage ────────────────────────────────────────────────────────────
 -- The "public" toggle on the venue-photos bucket only covers reads;
