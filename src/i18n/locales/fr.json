@@ -1,0 +1,269 @@
+{
+  "app": {
+    "name": "Halal Finder"
+  },
+  "nav": {
+    "home": "Accueil",
+    "explore": "Trouver des restaurants",
+    "about": "La certification expliquée",
+    "submit": "Proposer un restaurant",
+    "menu": "Menu",
+    "language": "Langue"
+  },
+  "countries": {
+    "DE": "Allemagne",
+    "NL": "Pays-Bas",
+    "BE": "Belgique",
+    "AT": "Autriche",
+    "CH": "Suisse"
+  },
+  "days": {
+    "mon": "Lundi",
+    "tue": "Mardi",
+    "wed": "Mercredi",
+    "thu": "Jeudi",
+    "fri": "Vendredi",
+    "sat": "Samedi",
+    "sun": "Dimanche"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "loadingLive": "Chargement des données en direct depuis OpenStreetMap — la première visite peut prendre jusqu'à une minute. Ensuite, tout est en cache et instantané.",
+    "loadError": "Une erreur s'est produite lors du chargement des restaurants. Veuillez réessayer.",
+    "fallbackNotice": "Les données en direct d'OpenStreetMap n'ont pas pu être chargées — l'échantillon intégré est affiché à la place.",
+    "ratingLabel": "Noté {{rating}} sur 5"
+  },
+  "geo": {
+    "denied": "L'accès à la localisation a été refusé.",
+    "unavailable": "Impossible de déterminer votre position.",
+    "unsupported": "Votre navigateur ne prend pas en charge la géolocalisation.",
+    "fallbackHint": "Vous pouvez rechercher une ville ou une adresse à la place."
+  },
+  "search": {
+    "placeholder": "Rechercher une ville ou une adresse…",
+    "searching": "Recherche en cours…",
+    "noResults": "Aucun lieu trouvé. Essayez une recherche plus précise.",
+    "error": "La recherche est temporairement indisponible. Veuillez réessayer."
+  },
+  "map": {
+    "youAreHere": "Vous êtes ici",
+    "viewDetails": "Voir les détails"
+  },
+  "cert": {
+    "certified": {
+      "label": "Certifié halal",
+      "short": "Certifié",
+      "desc": "Certifié par un organisme halal reconnu qui contrôle l'approvisionnement et la préparation. L'organisme certificateur est indiqué sur chaque fiche.",
+      "trust": "Garantie maximale — une organisation indépendante a contrôlé la cuisine et la chaîne d'approvisionnement."
+    },
+    "self-certified": {
+      "label": "Auto-déclaré",
+      "short": "Auto-déclaré",
+      "desc": "Le propriétaire déclare la nourriture halal, mais aucun organisme indépendant n'a contrôlé la cuisine.",
+      "trust": "Suffisant pour beaucoup — mais cela repose sur la parole du propriétaire ; demandez sur place si une certification stricte compte pour vous."
+    },
+    "halal-options": {
+      "label": "Options halal",
+      "short": "Options halal",
+      "desc": "Certains plats halal sont proposés, mais la cuisine prépare aussi des plats non halal. Un contact croisé est possible.",
+      "trust": "Garantie minimale — convient si vous acceptez les cuisines partagées ; confirmez toujours quels plats sont halal."
+    },
+    "statusLabel": "Statut halal",
+    "authorityLabel": "Certifié par",
+    "sourceLabel": "Source de ce statut",
+    "verifiedLabel": "Dernière vérification",
+    "disclaimer": "Le statut halal peut changer à tout moment — les certificats expirent, les propriétaires changent. Vérifiez sur place si c'est important pour vous. Cette appli affiche ses sources pour que vous puissiez juger par vous-même."
+  },
+  "home": {
+    "heroTitle": "Trouvez de la nourriture halal de confiance",
+    "heroSubtitle": "Des restaurants halal en Allemagne, aux Pays-Bas, en Belgique, en Autriche et en Suisse — avec des informations de certification transparentes pour chaque adresse.",
+    "searchPlaceholder": "Saisissez une ville ou une adresse…",
+    "nearMe": "Près de moi",
+    "locating": "Localisation…",
+    "trustLink": "Que signifient ces labels ?",
+    "countriesTitle": "Explorer par pays",
+    "placeCount_one": "{{count}} adresse",
+    "placeCount_other": "{{count}} adresses",
+    "mapTitle": "Tout sur la carte",
+    "browseAll": "Parcourir tous les restaurants",
+    "howTitle": "Pourquoi faire confiance à cette appli ?",
+    "how": {
+      "verify": {
+        "title": "Vérification transparente",
+        "body": "Chaque fiche indique son statut halal, qui l'a certifié, d'où vient cette information et quand elle a été vérifiée pour la dernière fois. Pas de vagues labels « halal friendly »."
+      },
+      "filter": {
+        "title": "Des filtres qui comptent",
+        "body": "Filtrez par niveau de certification, cuisine, prix, note, horaires et distance — pour ne voir que les adresses qui répondent à vos exigences."
+      },
+      "contribute": {
+        "title": "Porté par la communauté",
+        "body": "Vous connaissez une adresse halal qui manque ? Proposez-la en deux minutes. Construit sur des données ouvertes (OpenStreetMap) et gratuit pour tous."
+      }
+    },
+    "submitCta": "Proposer un restaurant"
+  },
+  "results": {
+    "title": "Restaurants halal",
+    "searchPlaceholder": "Rechercher près d'une ville ou d'une adresse…",
+    "myLocation": "votre position",
+    "nearLabel": "Distances depuis {{place}}.",
+    "clearLocation": "Effacer la position",
+    "count_one": "{{count}} adresse trouvée",
+    "count_other": "{{count}} adresses trouvées",
+    "viewToggle": "Changer de vue",
+    "listView": "Liste",
+    "mapView": "Carte",
+    "showMore": "Afficher plus ({{count}} restants)",
+    "emptyTitle": "Aucune adresse ne correspond à vos filtres",
+    "emptyBody": "Retirez un filtre ou élargissez la distance — ou proposez un restaurant que vous connaissez."
+  },
+  "favorites": {
+    "save": "Enregistrer",
+    "savedLabel": "Enregistré",
+    "remove": "Retirer des favoris",
+    "onlySaved": "Favoris uniquement"
+  },
+  "filters": {
+    "title": "Filtrer les résultats",
+    "name": "Nom",
+    "namePlaceholder": "ex. kebab, Sultan…",
+    "country": "Pays",
+    "city": "Ville",
+    "cuisine": "Cuisine",
+    "certification": "Statut halal",
+    "price": "Prix",
+    "rating": "Note",
+    "distance": "Distance",
+    "openNow": "Ouvert maintenant",
+    "sort": "Trier par",
+    "clear": "Effacer les filtres",
+    "allCountries": "Tous les pays",
+    "allCities": "Toutes les villes",
+    "allCuisines": "Toutes les cuisines",
+    "anyCert": "Tout statut halal",
+    "anyPrice": "Tout prix",
+    "anyRating": "Toute note",
+    "anyDistance": "Toute distance",
+    "minRating": "{{rating}}+ étoiles",
+    "withinKm": "Dans un rayon de {{km}} km",
+    "sortRating": "Mieux notés",
+    "sortDistance": "Plus proches d'abord",
+    "sortName": "Nom A–Z"
+  },
+  "card": {
+    "openNow": "Ouvert",
+    "closed": "Fermé"
+  },
+  "detail": {
+    "breadcrumb": "Fil d'Ariane",
+    "notFound": "Restaurant introuvable",
+    "notFoundBody": "Cette fiche n'existe pas ou a été supprimée.",
+    "backToResults": "Retour à tous les restaurants",
+    "certTitle": "Vérification halal",
+    "contactTitle": "Contact & itinéraire",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "website": "Site web",
+    "directions": "Itinéraire (OpenStreetMap)",
+    "googleMaps": "Photos & avis sur Google Maps",
+    "share": "Partager",
+    "linkCopied": "Lien copié !",
+    "hoursTitle": "Horaires d'ouverture",
+    "closedDay": "Fermé",
+    "hoursUnknown": "Horaires non disponibles.",
+    "mapTitle": "Plan d'accès"
+  },
+  "community": {
+    "title": "Avis de la communauté",
+    "note": "Notes et confirmations halal des visiteurs. Un signal communautaire — pas un substitut à une certification formelle.",
+    "beFirst": "Pas encore d'avis — soyez le premier à partager votre expérience.",
+    "ratingCount_one": "sur la base de {{count}} note",
+    "ratingCount_other": "sur la base de {{count}} notes",
+    "confirmedCount_one": "{{count}} visiteur a confirmé que cet endroit est halal",
+    "confirmedCount_other": "{{count}} visiteurs ont confirmé que cet endroit est halal",
+    "notHalalCount_one": "{{count}} visiteur signale que ce n'est PAS halal — vérifiez avant d'y aller",
+    "notHalalCount_other": "{{count}} visiteurs signalent que ce n'est PAS halal — vérifiez avant d'y aller",
+    "cardReviews_one": "({{count}} avis)",
+    "cardReviews_other": "({{count}} avis)",
+    "cardSource": "Note communautaire des utilisateurs de l'appli",
+    "photoAlt": "Photo communautaire de ce restaurant",
+    "formTitle": "Vous y êtes allé ? Partagez votre expérience",
+    "yourRating": "Votre note (facultatif)",
+    "starLabel_one": "{{count}} étoile",
+    "starLabel_other": "{{count}} étoiles",
+    "halalQuestion": "Était-ce halal ?",
+    "signal": {
+      "confirmed": "Oui — j'ai confirmé que c'était halal",
+      "unsure": "Je ne suis pas sûr",
+      "not_halal": "Non — ce n'était pas halal"
+    },
+    "signalRequired": "Veuillez répondre à la question halal — c'est le cœur de cette appli.",
+    "comment": "Commentaire (facultatif)",
+    "commentPlaceholder": "Qu'avez-vous mangé ? Comment avez-vous vérifié que c'était halal ?",
+    "photo": "Photo (facultatif, 2 Mo max.)",
+    "photoTooLarge": "Cette photo dépasse 2 Mo — choisissez-en une plus petite.",
+    "post": "Publier l'avis",
+    "posting": "Publication…",
+    "postFailed": "Votre avis n'a pas pu être publié. Veuillez réessayer.",
+    "thanks": "Merci — votre avis est en ligne et aide les autres convives."
+  },
+  "about": {
+    "title": "Comment fonctionne la certification halal",
+    "intro": "« Halal » sur un menu peut vouloir dire des choses très différentes. Cette page explique les trois niveaux de confiance que nous utilisons, et qui certifie la nourriture halal dans les cinq pays couverts.",
+    "levelsTitle": "Les trois niveaux de confiance",
+    "countriesTitle": "La certification dans chaque pays",
+    "countriesIntro": "Il n'existe pas d'autorité halal européenne unique. Chaque pays a ses propres organismes certificateurs, généralement des structures privées ou des communautés religieuses. Les noms ci-dessous sont ceux que vous verrez le plus souvent sur les certificats en vitrine.",
+    "country": {
+      "DE": "L'Allemagne n'a pas de réglementation halal publique ; la certification est assurée par des organismes privés comme Halal Control e.V. (Rüsselsheim) et l'European Halal Certification Institute. Beaucoup de restaurants turcs et arabes sont auto-déclarés plutôt que formellement audités.",
+      "NL": "Aux Pays-Bas, Halal Correct Certification (TQHCC, Leyde) et Halal Quality Control sont les certificateurs les plus établis. Les grandes communautés turque et marocaine font que la nourriture halal auto-déclarée y est très courante.",
+      "BE": "En Belgique, la certification de l'abattage halal est largement organisée par des organismes liés à l'Exécutif des Musulmans de Belgique, aux côtés de certificateurs privés comme HFCE. Bruxelles et Anvers ont une scène halal très dense.",
+      "AT": "En Autriche, la Communauté religieuse islamique d'Autriche (IGGÖ) est l'organisme officiellement reconnu qui délivre les certificats halal. Le 16e arrondissement de Vienne, autour du Brunnenmarkt, concentre adresses certifiées et auto-déclarées.",
+      "CH": "La Suisse compte des certificateurs privés comme Halal Certification Services (Genève) pour la production alimentaire ; la certification des restaurants est plus rare, la plupart des adresses halal de Zurich et Genève sont donc auto-déclarées."
+    },
+    "methodTitle": "Comment cette appli vérifie les fiches",
+    "methodBody1": "Chaque fiche porte un statut halal, la source de ce statut (certificat vu dans l'établissement, annuaire public d'un organisme, déclaration du propriétaire ou étiquetage communautaire sur OpenStreetMap) et la date de dernière vérification.",
+    "methodBody2": "Nous ne réduisons jamais cela à un seul label « halal ». Un restaurant certifié et un kebab sur parole du propriétaire sont des niveaux de garantie différents — et vous méritez de voir cette différence d'un coup d'œil.",
+    "helpTitle": "Aidez-nous à rester exacts",
+    "helpBody": "Un certificat expiré, un restaurant fermé ou une perle manquante ? Une proposition prend deux minutes et garde la carte fiable pour tous."
+  },
+  "submit": {
+    "title": "Proposer un restaurant",
+    "intro": "Vous connaissez une adresse halal qui manque ? Ajoutez-la ici. Soyez précis sur le statut halal — l'exactitude fait l'utilité de cette appli.",
+    "sectionBasics": "Informations de base",
+    "sectionHalal": "Statut halal",
+    "sectionContact": "Contact (facultatif)",
+    "name": "Nom du restaurant",
+    "address": "Adresse",
+    "city": "Ville",
+    "selectCountry": "Choisissez un pays…",
+    "cuisine": "Cuisine(s)",
+    "cuisinePlaceholder": "ex. turque, grill — séparées par des virgules",
+    "halalHint": "Choisissez le niveau dont vous pouvez réellement répondre. En cas de doute sur une certification formelle, choisissez auto-déclaré.",
+    "authority": "Organisme certificateur",
+    "authorityPlaceholder": "ex. HFCE, Halal Control e.V., Halal Correct",
+    "source": "Comment le savez-vous ?",
+    "sourcePlaceholder": "ex. certificat affiché dans l'établissement, demandé au propriétaire",
+    "notes": "Autre chose à savoir ?",
+    "required": "Ce champ est obligatoire.",
+    "authorityRequired": "Veuillez indiquer l'organisme certificateur pour une fiche certifiée.",
+    "submitBtn": "Envoyer le restaurant",
+    "storageNote": "Les propositions sont pour l'instant enregistrées uniquement sur votre appareil. Une fois le backend de modération connecté, elles seront vérifiées avant publication.",
+    "successTitle": "Merci !",
+    "successBody": "Votre proposition a été enregistrée sur cet appareil. Dès que le backend de modération sera actif, elle sera vérifiée puis publiée.",
+    "yourSubmissions": "Vos propositions sur cet appareil",
+    "pending": "En attente de vérification",
+    "remove": "Supprimer"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "La page que vous cherchez n'existe pas.",
+    "home": "Retour à l'accueil"
+  },
+  "footer": {
+    "tagline": "Restaurants halal en Allemagne, aux Pays-Bas, en Belgique, en Autriche et en Suisse — gratuit, ouvert et porté par la communauté.",
+    "links": "Navigation du pied de page",
+    "dataNote": "Données cartographiques",
+    "disclaimer": "Les fiches sont informatives. Vérifiez toujours le statut halal sur place."
+  }
+}

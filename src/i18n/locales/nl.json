@@ -1,0 +1,269 @@
+{
+  "app": {
+    "name": "Halal Finder"
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Restaurants vinden",
+    "about": "Hoe certificering werkt",
+    "submit": "Restaurant aanmelden",
+    "menu": "Menu",
+    "language": "Taal"
+  },
+  "countries": {
+    "DE": "Duitsland",
+    "NL": "Nederland",
+    "BE": "België",
+    "AT": "Oostenrijk",
+    "CH": "Zwitserland"
+  },
+  "days": {
+    "mon": "Maandag",
+    "tue": "Dinsdag",
+    "wed": "Woensdag",
+    "thu": "Donderdag",
+    "fri": "Vrijdag",
+    "sat": "Zaterdag",
+    "sun": "Zondag"
+  },
+  "common": {
+    "loading": "Laden…",
+    "loadingLive": "Live restaurantgegevens van OpenStreetMap worden geladen — het eerste bezoek kan tot een minuut duren. Daarna staat alles in de cache en is het direct beschikbaar.",
+    "loadError": "Er ging iets mis bij het laden van de restaurants. Probeer het opnieuw.",
+    "fallbackNotice": "Live gegevens van OpenStreetMap konden niet worden geladen — in plaats daarvan zie je de ingebouwde voorbeelddataset.",
+    "ratingLabel": "Beoordeeld met {{rating}} van 5"
+  },
+  "geo": {
+    "denied": "Toegang tot je locatie is geweigerd.",
+    "unavailable": "We konden je locatie niet bepalen.",
+    "unsupported": "Je browser ondersteunt geen geolocatie.",
+    "fallbackHint": "Je kunt in plaats daarvan zoeken op een stad of adres."
+  },
+  "search": {
+    "placeholder": "Zoek een stad of adres…",
+    "searching": "Zoeken…",
+    "noResults": "Geen plaatsen gevonden. Probeer een specifiekere zoekopdracht.",
+    "error": "Zoeken is tijdelijk niet beschikbaar. Probeer het opnieuw."
+  },
+  "map": {
+    "youAreHere": "Je bent hier",
+    "viewDetails": "Details bekijken"
+  },
+  "cert": {
+    "certified": {
+      "label": "Halal-gecertificeerd",
+      "short": "Gecertificeerd",
+      "desc": "Gecertificeerd door een erkende halal-instantie die herkomst en bereiding controleert. De certificerende instantie staat bij elke vermelding.",
+      "trust": "Hoogste zekerheid — een onafhankelijke organisatie heeft de keuken en de leveranciersketen gecontroleerd."
+    },
+    "self-certified": {
+      "label": "Zelfverklaard",
+      "short": "Zelfverklaard",
+      "desc": "De eigenaar verklaart het eten halal, maar geen onafhankelijke instantie heeft de keuken gecontroleerd.",
+      "trust": "Voor veel gasten voldoende — maar het berust op het woord van de eigenaar. Vraag het ter plaatse na als strikte certificering belangrijk voor je is."
+    },
+    "halal-options": {
+      "label": "Halal-opties",
+      "short": "Halal-opties",
+      "desc": "Er zijn enkele halal-gerechten, maar de keuken bereidt ook niet-halal eten. Kruisbesmetting is mogelijk.",
+      "trust": "Laagste zekerheid — geschikt als je gedeelde keukens accepteert; vraag altijd welke gerechten halal zijn."
+    },
+    "statusLabel": "Halal-status",
+    "authorityLabel": "Gecertificeerd door",
+    "sourceLabel": "Bron van deze status",
+    "verifiedLabel": "Laatst gecontroleerd",
+    "disclaimer": "De halal-status kan op elk moment veranderen — certificaten verlopen, eigenaren wisselen. Controleer het ter plaatse als het belangrijk voor je is. Deze app toont haar bronnen zodat je zelf kunt oordelen."
+  },
+  "home": {
+    "heroTitle": "Vind halal eten dat je kunt vertrouwen",
+    "heroSubtitle": "Halal-restaurants in Duitsland, Nederland, België, Oostenrijk en Zwitserland — met transparante certificeringsinformatie bij elke vermelding.",
+    "searchPlaceholder": "Voer een stad of adres in…",
+    "nearMe": "In de buurt",
+    "locating": "Locatie bepalen…",
+    "trustLink": "Wat betekenen deze labels?",
+    "countriesTitle": "Verken per land",
+    "placeCount_one": "{{count}} plek",
+    "placeCount_other": "{{count}} plekken",
+    "mapTitle": "Alles op de kaart",
+    "browseAll": "Alle restaurants bekijken",
+    "howTitle": "Waarom deze app vertrouwen?",
+    "how": {
+      "verify": {
+        "title": "Transparante verificatie",
+        "body": "Elke vermelding toont de halal-status, wie het certificaat afgaf, waar die informatie vandaan komt en wanneer die voor het laatst is gecontroleerd. Geen vage \"halal-vriendelijk\"-labels."
+      },
+      "filter": {
+        "title": "Filters die ertoe doen",
+        "body": "Filter op certificeringsniveau, keuken, prijs, beoordeling, openingstijden en afstand — zo zie je alleen plekken die aan jouw norm voldoen."
+      },
+      "contribute": {
+        "title": "Gedragen door de community",
+        "body": "Ken je een halal-zaak die ontbreekt? Meld die in twee minuten aan. Gebouwd op open data (OpenStreetMap) en gratis voor iedereen."
+      }
+    },
+    "submitCta": "Restaurant aanmelden"
+  },
+  "results": {
+    "title": "Halal-restaurants",
+    "searchPlaceholder": "Zoek bij een stad of adres…",
+    "myLocation": "jouw locatie",
+    "nearLabel": "Afstanden vanaf {{place}}.",
+    "clearLocation": "Locatie wissen",
+    "count_one": "{{count}} plek gevonden",
+    "count_other": "{{count}} plekken gevonden",
+    "viewToggle": "Weergave wisselen",
+    "listView": "Lijst",
+    "mapView": "Kaart",
+    "showMore": "Meer tonen ({{count}} resterend)",
+    "emptyTitle": "Geen plekken voldoen aan je filters",
+    "emptyBody": "Verwijder een filter of vergroot de afstand — of meld een restaurant aan dat jij kent."
+  },
+  "favorites": {
+    "save": "Bewaren",
+    "savedLabel": "Bewaard",
+    "remove": "Uit bewaard verwijderen",
+    "onlySaved": "Alleen bewaard"
+  },
+  "filters": {
+    "title": "Resultaten filteren",
+    "name": "Naam",
+    "namePlaceholder": "bijv. kebab, Sultan…",
+    "country": "Land",
+    "city": "Stad",
+    "cuisine": "Keuken",
+    "certification": "Halal-status",
+    "price": "Prijs",
+    "rating": "Beoordeling",
+    "distance": "Afstand",
+    "openNow": "Nu open",
+    "sort": "Sorteren op",
+    "clear": "Filters wissen",
+    "allCountries": "Alle landen",
+    "allCities": "Alle steden",
+    "allCuisines": "Alle keukens",
+    "anyCert": "Elke halal-status",
+    "anyPrice": "Elke prijs",
+    "anyRating": "Elke beoordeling",
+    "anyDistance": "Elke afstand",
+    "minRating": "{{rating}}+ sterren",
+    "withinKm": "Binnen {{km}} km",
+    "sortRating": "Hoogst beoordeeld",
+    "sortDistance": "Dichtstbij eerst",
+    "sortName": "Naam A–Z"
+  },
+  "card": {
+    "openNow": "Nu open",
+    "closed": "Gesloten"
+  },
+  "detail": {
+    "breadcrumb": "Kruimelpad",
+    "notFound": "Restaurant niet gevonden",
+    "notFoundBody": "Deze vermelding bestaat niet of is verwijderd.",
+    "backToResults": "Terug naar alle restaurants",
+    "certTitle": "Halal-verificatie",
+    "contactTitle": "Contact & route",
+    "address": "Adres",
+    "phone": "Telefoon",
+    "website": "Website",
+    "directions": "Routebeschrijving (OpenStreetMap)",
+    "googleMaps": "Foto's & reviews op Google Maps",
+    "share": "Delen",
+    "linkCopied": "Link gekopieerd!",
+    "hoursTitle": "Openingstijden",
+    "closedDay": "Gesloten",
+    "hoursUnknown": "Openingstijden niet beschikbaar.",
+    "mapTitle": "Locatiekaart"
+  },
+  "community": {
+    "title": "Community-reviews",
+    "note": "Beoordelingen en halal-bevestigingen van bezoekers. Een community-signaal — geen vervanging voor formele certificering.",
+    "beFirst": "Nog geen community-reviews — deel als eerste je ervaring.",
+    "ratingCount_one": "op basis van {{count}} beoordeling",
+    "ratingCount_other": "op basis van {{count}} beoordelingen",
+    "confirmedCount_one": "{{count}} bezoeker bevestigde dat deze plek halal is",
+    "confirmedCount_other": "{{count}} bezoekers bevestigden dat deze plek halal is",
+    "notHalalCount_one": "{{count}} bezoeker meldde dat het NIET halal is — controleer voordat je gaat",
+    "notHalalCount_other": "{{count}} bezoekers meldden dat het NIET halal is — controleer voordat je gaat",
+    "cardReviews_one": "({{count}} review)",
+    "cardReviews_other": "({{count}} reviews)",
+    "cardSource": "Community-beoordeling van app-gebruikers",
+    "photoAlt": "Community-foto van dit restaurant",
+    "formTitle": "Hier geweest? Deel je ervaring",
+    "yourRating": "Jouw beoordeling (optioneel)",
+    "starLabel_one": "{{count}} ster",
+    "starLabel_other": "{{count}} sterren",
+    "halalQuestion": "Was het halal?",
+    "signal": {
+      "confirmed": "Ja — ik heb bevestigd dat het halal was",
+      "unsure": "Ik weet het niet zeker",
+      "not_halal": "Nee — het was niet halal"
+    },
+    "signalRequired": "Beantwoord de halal-vraag — dat is de kern van deze app.",
+    "comment": "Opmerking (optioneel)",
+    "commentPlaceholder": "Wat heb je gegeten? Hoe heb je gecontroleerd dat het halal was?",
+    "photo": "Foto (optioneel, max. 2 MB)",
+    "photoTooLarge": "Die foto is groter dan 2 MB — kies een kleinere.",
+    "post": "Review plaatsen",
+    "posting": "Plaatsen…",
+    "postFailed": "Je review kon niet worden geplaatst. Probeer het opnieuw.",
+    "thanks": "Bedankt — je review staat online en helpt andere gasten."
+  },
+  "about": {
+    "title": "Hoe halal-certificering werkt",
+    "intro": "\"Halal\" op een menukaart kan heel verschillende dingen betekenen. Deze pagina legt de drie vertrouwensniveaus uit die we gebruiken, en wie halal-eten certificeert in de vijf landen die we dekken.",
+    "levelsTitle": "De drie vertrouwensniveaus",
+    "countriesTitle": "Certificering per land",
+    "countriesIntro": "Er is geen Europese halal-autoriteit. Elk land heeft eigen certificerende organisaties, meestal private instanties of religieuze gemeenschappen. De namen hieronder zie je het vaakst op certificaten achter restaurantramen.",
+    "country": {
+      "DE": "Duitsland kent geen overheidsregulering van halal; certificering gebeurt door private instanties zoals Halal Control e.V. (Rüsselsheim) en het European Halal Certification Institute. Veel Turkse en Arabische restaurants zijn zelfverklaard in plaats van formeel gecontroleerd.",
+      "NL": "In Nederland zijn Halal Correct Certification (TQHCC, Leiden) en Halal Quality Control de meest gevestigde certificeerders. Door de grote Turkse en Marokkaanse gemeenschappen is zelfverklaard halal-eten heel gebruikelijk.",
+      "BE": "In België verloopt de halal-slachtcertificering grotendeels via instanties verbonden aan het Moslimexecutief van België, naast private certificeerders zoals HFCE. Brussel en Antwerpen hebben een dichte halal-horecascene.",
+      "AT": "In Oostenrijk is de Islamitische Geloofsgemeenschap in Oostenrijk (IGGÖ) de officieel erkende instantie die halal-certificaten afgeeft. Het 16e district van Wenen rond de Brunnenmarkt is een centrum van gecertificeerde en zelfverklaarde zaken.",
+      "CH": "Zwitserland heeft private certificeerders zoals Halal Certification Services (Genève) voor voedselproductie; restaurantcertificering is zeldzamer, dus halal eten in Zürich en Genève is meestal zelfverklaard."
+    },
+    "methodTitle": "Hoe deze app vermeldingen verifieert",
+    "methodBody1": "Elke vermelding bevat een halal-status, de bron van die status (een certificaat in de zaak, het openbare register van een instantie, een verklaring van de eigenaar of community-tags op OpenStreetMap) en de datum van de laatste controle.",
+    "methodBody2": "We voegen dat nooit samen tot één vaag \"halal\"-label. Een gecertificeerd restaurant en een kebabzaak met het woord van de eigenaar zijn verschillende zekerheidsniveaus — en jij verdient het om dat verschil in één oogopslag te zien.",
+    "helpTitle": "Help de gegevens kloppend te houden",
+    "helpBody": "Een verlopen certificaat, een gesloten restaurant of een ontbrekende parel gespot? Aanmelden duurt twee minuten en houdt de kaart betrouwbaar voor iedereen."
+  },
+  "submit": {
+    "title": "Restaurant aanmelden",
+    "intro": "Ken je een halal-zaak die ontbreekt? Voeg die hier toe. Wees precies over de halal-status — nauwkeurigheid maakt deze app nuttig.",
+    "sectionBasics": "Basisgegevens",
+    "sectionHalal": "Halal-status",
+    "sectionContact": "Contact (optioneel)",
+    "name": "Naam van het restaurant",
+    "address": "Straat en huisnummer",
+    "city": "Stad",
+    "selectCountry": "Kies een land…",
+    "cuisine": "Keuken(s)",
+    "cuisinePlaceholder": "bijv. Turks, Grill — gescheiden door komma's",
+    "halalHint": "Kies het niveau waar je echt voor kunt instaan. Weet je niet zeker of het formeel gecertificeerd is, kies dan zelfverklaard.",
+    "authority": "Certificerende instantie",
+    "authorityPlaceholder": "bijv. Halal Correct, Halal Control e.V., IGGÖ",
+    "source": "Hoe weet je dit?",
+    "sourcePlaceholder": "bijv. certificaat in de zaak gezien, eigenaar gevraagd",
+    "notes": "Nog iets dat we moeten weten?",
+    "required": "Dit veld is verplicht.",
+    "authorityRequired": "Noem de certificerende instantie voor een gecertificeerde vermelding.",
+    "submitBtn": "Restaurant indienen",
+    "storageNote": "Aanmeldingen worden voorlopig alleen op je apparaat opgeslagen. Zodra een beoordelings-backend is aangesloten, worden ze gecontroleerd vóór publicatie.",
+    "successTitle": "Bedankt!",
+    "successBody": "Je aanmelding is op dit apparaat opgeslagen. Zodra het beoordelings-backend live is, wordt die geverifieerd en gepubliceerd.",
+    "yourSubmissions": "Jouw aanmeldingen op dit apparaat",
+    "pending": "In behandeling",
+    "remove": "Verwijderen"
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "body": "De pagina die je zoekt bestaat niet.",
+    "home": "Terug naar home"
+  },
+  "footer": {
+    "tagline": "Halal-restaurants in Duitsland, Nederland, België, Oostenrijk en Zwitserland — gratis, open en gedragen door de community.",
+    "links": "Voettekstnavigatie",
+    "dataNote": "Kaartgegevens",
+    "disclaimer": "Vermeldingen zijn informatief. Controleer de halal-status altijd ter plaatse."
+  }
+}
