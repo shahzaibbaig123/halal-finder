@@ -24,7 +24,8 @@
   --font:
     'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto,
     'Helvetica Neue', Arial, sans-serif;
-  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', system-ui, sans-serif;
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%235b6877' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   /* Tiled 8-point star lattice — a quiet nod to Islamic geometry. */
   --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.07'%3E%3Crect x='12' y='12' width='48' height='48'/%3E%3Crect x='12' y='12' width='48' height='48' transform='rotate(45 36 36)'/%3E%3C/g%3E%3C/svg%3E");
 }
@@ -72,8 +73,42 @@ h2,
 .section-title,
 .hero-title {
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* ─── Modern form controls ──────────────────────────────────────────── */
+/* Native selects keep their accessibility but lose the OS-default look. */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: var(--color-surface);
+  background-image: var(--chevron);
+  background-repeat: no-repeat;
+  background-position: right 0.65rem center;
+  background-size: 1rem;
+  padding-right: 2.1rem !important;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+select:hover {
+  border-color: rgba(13, 110, 102, 0.45) !important;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  border-color: rgba(13, 110, 102, 0.55) !important;
+  box-shadow: 0 0 0 4px rgba(13, 110, 102, 0.12);
+  outline: none;
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  accent-color: var(--color-primary);
+  width: 1.05rem;
+  height: 1.05rem;
 }
 
 .app {
@@ -346,11 +381,12 @@ h2,
 
 .lang-switch select {
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 500;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  padding: 0.25rem 0.35rem;
-  background: var(--color-surface);
+  border-radius: 999px;
+  padding: 0.32rem 0.6rem;
+  background-color: var(--color-surface);
   color: var(--color-text);
 }
 
@@ -793,12 +829,13 @@ h2,
 
 .filter-field select {
   width: 100%;
-  padding: 0.45rem 0.5rem;
+  padding: 0.55rem 0.65rem;
   font: inherit;
   font-size: 0.92rem;
+  font-weight: 500;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  border-radius: 10px;
+  background-color: var(--color-surface);
   color: var(--color-text);
 }
 
@@ -858,10 +895,12 @@ h2,
 .sort-field select {
   font: inherit;
   font-size: 0.9rem;
-  padding: 0.3rem 0.4rem;
+  font-weight: 500;
+  padding: 0.4rem 0.55rem;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
 }
 
 .view-toggle {
@@ -1203,11 +1242,11 @@ h2,
 .form-field select,
 .form-field textarea {
   width: 100%;
-  padding: 0.55rem 0.65rem;
+  padding: 0.6rem 0.75rem;
   font: inherit;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  border-radius: 10px;
+  background-color: var(--color-surface);
   color: var(--color-text);
 }
 

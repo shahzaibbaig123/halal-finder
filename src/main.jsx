@@ -5,7 +5,7 @@ import App from './App.jsx'
 import './i18n/index.js'
 // Self-hosted fonts (no Google Fonts CDN — GDPR-relevant for our audience).
 import '@fontsource-variable/inter'
-import '@fontsource-variable/fraunces'
+import '@fontsource-variable/space-grotesk'
 import 'leaflet/dist/leaflet.css'
 import './styles.css'
 
